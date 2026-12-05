@@ -27,4 +27,4 @@ Make, Claude API, Airtable, Next.js, TypeScript, Supabase, FastAPI
 
 ## Work with me
 
-manasmahodaya.com | DM @introducejobs | LinkedIn
+[manasmahodaya.com](https://manasmahodaya.com) | DM [@introducejobs](https://x.com/introducejobs) | [LinkedIn](https://linkedin.com/in/manasmahodaya)
